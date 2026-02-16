@@ -1,0 +1,138 @@
+/* Admin panel - modern form stilleri */
+.admin-form-wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 1.5rem 0;
+}
+.admin-form-wrap .card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    margin-bottom: 1.25rem;
+    overflow: hidden;
+}
+.admin-form-wrap .card-header {
+    background: #f8f9fa;
+    font-weight: 600;
+    padding: 0.75rem 1.25rem;
+    border-bottom: 1px solid #eee;
+}
+.admin-form-wrap .card-body {
+    padding: 1.25rem;
+}
+.admin-form-wrap .form-label {
+    font-weight: 500;
+    color: #374151;
+    margin-bottom: 0.35rem;
+}
+.admin-form-wrap .form-control,
+.admin-form-wrap .form-select {
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    padding: 0.5rem 0.75rem;
+}
+.admin-form-wrap .form-control:focus,
+.admin-form-wrap .form-select:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 3px rgba(13,110,253,0.15);
+}
+.admin-form-wrap .btn {
+    border-radius: 8px;
+    padding: 0.5rem 1.25rem;
+    font-weight: 500;
+}
+.admin-form-wrap h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 1.5rem;
+}
+.admin-form-wrap .form-actions {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 1.5rem;
+}
+/* Resim önizleme alanı */
+.img-preview-wrap {
+    margin-top: 0.75rem;
+    display: none;
+}
+.img-preview-wrap.has-preview {
+    display: block;
+}
+.img-preview-wrap img {
+    max-width: 200px;
+    max-height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+}
+.img-preview-wrap .preview-label {
+    font-size: 0.8rem;
+    color: #6b7280;
+    margin-bottom: 0.25rem;
+}
+.file-input-hint {
+    font-size: 0.8rem;
+    color: #6b7280;
+    margin-top: 0.35rem;
+}
+
+/* Admin liste sayfaları - modern tablo */
+.admin-page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+.admin-page-header h2 {
+    font-size: 1.35rem;
+    font-weight: 600;
+    color: #1f2937;
+    margin: 0;
+}
+.admin-table-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+    overflow: hidden;
+    margin-bottom: 1rem;
+}
+.admin-table-card .table {
+    margin-bottom: 0;
+}
+.admin-table-card .table thead th {
+    background: #f8f9fa;
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: #374151;
+    border-bottom: 1px solid #e5e7eb;
+    padding: 0.75rem 1rem;
+}
+.admin-table-card .table tbody td {
+    padding: 0.75rem 1rem;
+    vertical-align: middle;
+}
+.admin-table-card .table tbody tr:hover {
+    background: #fafafa;
+}
+.admin-thumb {
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+}
+.admin-thumb-placeholder {
+    width: 48px;
+    height: 48px;
+    background: #f3f4f6;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #9ca3af;
+    font-size: 1.25rem;
+}
